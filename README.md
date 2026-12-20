@@ -25,8 +25,6 @@ ExpAgent — автономный агент для планирования, с
 ## Документация
 
 - [AB_Testing_Platform_Specification.md](AB_Testing_Platform_Specification.md) — спецификация системы, инварианты и контракты инструментов.
-- [ExpAgent_Implementation_Plan.md](ExpAgent_Implementation_Plan.md) — план реализации по спринтам.
-- [ExpAgent_Design_Changes.md](ExpAgent_Design_Changes.md) — изменения в позиционировании проекта и их влияние на архитектуру.
 
 ## Быстрый старт
 

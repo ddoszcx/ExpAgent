@@ -378,7 +378,6 @@ exp_Agent/
 │   ├── test_trap_suite.py             # Интеграционный прогон Trap Suite через агента
 │   └── test_db_connectors.py          # Тестирование чтения/записи DuckDB и ClickHouse
 │
-├── ExpAgent_Design_Changes.md         # Журнал изменений позиционирования и дизайна проекта
 ├── requirements.txt                   # Зависимости окружения
 └── README.md                          # Руководство по установке и локальному запуску
 ```
